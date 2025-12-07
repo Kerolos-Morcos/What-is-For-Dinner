@@ -1,0 +1,514 @@
+/* General */
+:root {
+  /* Colors */
+  --color-red-50: oklch(97.1% 0.013 17.38);
+  --color-red-100: oklch(93.6% 0.032 17.717);
+  --color-red-500: oklch(63.7% 0.237 25.331);
+  --color-red-600: oklch(57.7% 0.245 27.325);
+  --color-red-800: oklch(44.4% 0.177 26.899);
+  --color-orange-50: oklch(98% 0.016 73.684);
+  --color-orange-100: oklch(95.4% 0.038 75.164);
+  --color-orange-200: oklch(90.1% 0.076 70.697);
+  --color-orange-300: oklch(83.7% 0.128 66.29);
+  --color-orange-500: oklch(70.5% 0.213 47.604);
+  --color-orange-600: oklch(64.6% 0.222 41.116);
+  --color-amber-50: oklch(98.7% 0.022 95.277);
+  --color-amber-400: oklch(82.8% 0.189 84.429);
+  --color-amber-600: oklch(66.6% 0.179 58.318);
+  --color-yellow-50: oklch(98.7% 0.026 102.212);
+  --color-yellow-100: oklch(97.3% 0.071 103.193);
+  --color-yellow-400: oklch(85.2% 0.199 91.936);
+  --color-yellow-600: oklch(68.1% 0.162 75.834);
+  --color-green-100: oklch(96.2% 0.044 156.743);
+  --color-green-600: oklch(62.7% 0.194 149.214);
+  --color-green-700: oklch(52.7% 0.154 150.069);
+  --color-blue-100: oklch(93.2% 0.032 255.585);
+  --color-blue-500: oklch(62.3% 0.214 259.815);
+  --color-blue-600: oklch(54.6% 0.245 262.881);
+  --color-blue-700: oklch(48.8% 0.243 264.376);
+  --color-pink-100: oklch(94.8% 0.028 342.258);
+  --color-pink-600: oklch(59.2% 0.249 0.584);
+  --color-gray-50: oklch(98.5% 0.002 247.839);
+  --color-gray-200: oklch(92.8% 0.006 264.531);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-900: oklch(21% 0.034 264.665);
+  --color-white: #fff;
+}
+/* Color Classes */
+/* Colors */
+.bg-orange {
+  background: #ffe8d6;
+}
+.bg-blue {
+  background: #e0edff;
+}
+.bg-yellow {
+  background: #fff7d1;
+}
+.bg-red {
+  background: #ffe1e1;
+}
+.bg-green {
+  background: #e5ffe9;
+}
+.bg-pink {
+  background: #ffe1f1;
+}
+.text-orange {
+  color: #ff7a00;
+}
+.text-blue {
+  color: #4785ff;
+}
+.text-yellow {
+  color: #c9a500;
+}
+.text-red {
+  color: #ff3b3b;
+}
+.text-green {
+  color: #2ea34a;
+}
+.text-pink {
+  color: #ff4fa0;
+}
+/* Color Classes */
+body {
+  scroll-behavior: smooth;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  background: linear-gradient(
+    to right,
+    var(--color-orange-50),
+    var(--color-amber-50),
+    var(--color-yellow-50)
+  );
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+}
+img {
+  max-width: 100%;
+  object-fit: cover;
+  display: block;
+  font-size: 0;
+}
+.container {
+  max-width: 1030px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+#nav {
+  position: relative;
+  background-color: var(--color-white);
+}
+#nav::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0.06px;
+  background-color: var(--color-orange-100);
+}
+#nav .nav-item img {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-orange-300);
+}
+#nav .navbar-icon {
+  width: 40px;
+  height: 40px;
+  color: var(--color-white);
+  background: linear-gradient(
+    to right,
+    var(--color-orange-500),
+    var(--color-red-500)
+  );
+}
+.navbar {
+  --bs-navbar-padding-y: 5px;
+}
+.navbar-toggler {
+  font-size: 16px;
+  border: none;
+}
+.navbar-toggler:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+#nav .navbar-icon i {
+  color: var(--color-white);
+  font-size: 14px;
+}
+.navbar-text h1 {
+  color: var(--color-gray-900);
+  font-weight: 700;
+  font-size: 20px;
+}
+.navbar-text p {
+  color: var(--color-gray-500);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+}
+.navbar-logo-data {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.nav-item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.nav-item {
+  color: var(--color-gray-600);
+  transition: color 0.2s ease;
+}
+.nav-item:hover {
+  color: var(--color-orange-600);
+}
+/* Main */
+.nav-underline {
+  position: relative;
+}
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-gray-200);
+}
+main {
+  padding: 30px 0px;
+}
+.left-side-img {
+  position: relative;
+  height: 100%;
+}
+.left-side-img img {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  height: 100%;
+}
+.rating-review {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: var(--color-white);
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+.rating-item i {
+  color: var(--color-yellow-400);
+  font-size: 13px;
+}
+.rating-item p {
+  color: var(--color-gray-900);
+  font-size: 14px;
+}
+.rating-item span {
+  color: var(--color-gray-500);
+  font-weight: 400;
+  font-size: 12px;
+}
+.cooking-data {
+  position: absolute;
+  bottom: 20px;
+  left: 10px;
+  transform: translateX(10px);
+  background-color: var(--color-white);
+  padding: 18px 20px;
+  border-radius: 15px;
+  width: 90%;
+  text-align: center;
+}
+.cooking-item p {
+  color: var(--color-gray-500);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 0px;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+.cooking-item span {
+  color: var(--color-gray-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+.cooking-item i {
+  font-size: 18px;
+}
+.cooking-item .fa-clock {
+  color: var(--color-orange-500);
+}
+.cooking-item .fa-fire-burner {
+  color: var(--color-red-500);
+}
+.cooking-item .fa-users {
+  color: var(--color-blue-500);
+}
+/* Right Side */
+.radius-b {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.radius-l {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+.difficulty-nationality-spans span {
+  padding: 13px 15px;
+  border-radius: 15px;
+  color: var(--color-gray-500);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 0px;
+  border: 1px solid var(--color-gray-100);
+  margin-bottom: 10px;
+}
+.difficulty-nationality-spans span:first-child {
+  color: var(--color-green-700);
+  background-color: var(--color-green-100);
+}
+.difficulty-nationality-spans span:last-child {
+  color: var(--color-blue-700);
+  background-color: var(--color-blue-100);
+}
+.meal-right-side-text h3 {
+  color: #101828;
+  font-weight: bold;
+  font-size: 24px;
+}
+.meal-right-side-text p {
+  color: var(--color-gray-500);
+  font-size: 14px;
+  line-height: 28px;
+  margin-bottom: 15px;
+}
+/* Icons */
+.right-side-icon {
+  background-color: var(--color-orange-100);
+  padding: 14px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.right-side-icon i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-orange-600);
+  font-size: 13px;
+}
+.right-side-icon:hover {
+  background-color: var(--color-orange-200);
+}
+/* Warning Preparation Time */
+.time-warning {
+  background-color: var(--color-red-50);
+  padding: 14px 10px;
+  border-radius: 8px;
+  border-left: var(--color-red-500) solid 4px;
+}
+.time-warning-content i {
+  color: var(--color-red-500);
+  font-size: 16px;
+}
+.time-warning-text p {
+  color: var(--color-red-800);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 8px;
+}
+.time-warning-text span {
+  color: var(--color-red-600);
+  font-size: 12px;
+  line-height: 0px;
+}
+/* Meal Tabs */
+.tab-content {
+  overflow: auto;
+  height: 40vh;
+}
+#meal-tabs {
+  margin-top: 30px;
+}
+#meal-tabs button {
+  color: var(--color-gray-500);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 0px;
+  padding: 10px 15px;
+}
+#meal-tabs .nav-link.active {
+  color: var(--color-orange-600);
+}
+.ingredients-bg {
+  background-image: linear-gradient(
+    to right,
+    var(--color-orange-50),
+    var(--color-amber-50)
+  );
+  padding-top: 15px;
+  padding-bottom: 1px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.num {
+  background-color: var(--color-orange-500);
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  font-weight: 600;
+  margin-right: 10px;
+}
+.ingredients-list {
+  list-style-type: none;
+  padding: 0px 15px;
+  margin: 0px;
+}
+.ingredients-list li {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 13px;
+  color: var(--color-gray-700);
+}
+#instructions-list .num {
+  background-color: var(--color-orange-500);
+  width: 35px;
+  height: 35px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-right: 10px;
+}
+#instructions-list .list-item {
+  display: flex;
+  align-items: baseline;
+  font-size: 14px;
+  margin-bottom: 13px;
+  color: var(--color-gray-700);
+}
+/* Nutrition */
+/* Scroll Area */
+.nutrition-scroll {
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+/* Card Design */
+.nutrition-card {
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Text */
+.title {
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.value {
+  font-size: 16px;
+  color: #222;
+  font-weight: 700;
+}
+
+/* Icon container */
+.icon-box {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#nutrition-list .row {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+/* Chef's Tips */
+/* Scroll area */
+.tips-scroll {
+  max-height: 350px;
+  overflow-y: auto;
+}
+/* Tip Card */
+.tip-card {
+  background: #fff8e6;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border-left: 4px solid #f7a400;
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+/* Icon Circle */
+.check-icon {
+  width: 20px;
+  height: 20px;
+  background: #e17100;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.check-icon i {
+  color: white;
+  font-size: 9px;
+}
+/* Text Style */
+.tip-text {
+  color: #444;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Button */
+.try-divider {
+  border: none;
+  border-top: 1px solid var(--color-gray-500);
+  margin: 10px 0px;
+}
+.try-btn-wrapper {
+  display: flex;
+  justify-content: start;
+}
+.try-btn {
+  background: var(--color-orange-500);
+  color: var(--color-white);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+.try-btn i {
+  font-size: 0.9rem;
+}
+.try-btn:hover {
+  background: var(--color-orange-600);
+}
